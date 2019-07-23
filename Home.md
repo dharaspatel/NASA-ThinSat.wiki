@@ -1,8 +1,8 @@
 # Welcome to NASA ThinSat Summer Research! 
 
 ## Table of Contents: 
+###    The Mission
 ###    About Us
-###    Mechanical  
-###    Electrical  
-###    Simulations 
-###    Testing 
+###    Lt. Surge (Burt) 
+###    Cosmic DC (Joe) 
+###    Fall Out Boy (Bill) 
