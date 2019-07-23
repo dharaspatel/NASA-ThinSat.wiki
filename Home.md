@@ -2,7 +2,8 @@
 
 ## Table of Contents: 
 ###    The Mission
-###    About Us
 ###    Lt. Surge (Burt) 
 ###    Cosmic DC (Joe) 
 ###    Fall Out Boy (Bill) 
+
+## About Us 
