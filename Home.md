@@ -10,12 +10,8 @@ There are 3 main goals:
 
 ## About Us 
 
-Maximilian Schommer - Mechetronics Systems Engineer
-
-Dhara Patel - Electrical Engineer
-
-Emma Chickles - Electrical Engineer
-
-Abigail Nordwall - Mechanical Engineer
-
-Justin Kuminane - Physics Engineer 
+Maximilian Schommer - _Mechetronics Systems Engineer_  
+Dhara Patel - _Electrical Engineer_  
+Emma Chickles - _Electrical Engineer_  
+Abigail Nordwall - _Mechanical Engineer_  
+Justin Kuminane - _Physics Engineer_   
