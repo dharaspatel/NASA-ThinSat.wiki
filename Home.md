@@ -1,8 +1,8 @@
-# Welcome to ThinSat Summer Research Documentation! 
+# Welcome to NASA ThinSat Summer Research! 
 
 ## Table of Contents: 
-### About Us
-### Mechanical  
-### Electrical  
-### Simulations 
-### Testing 
+###    About Us
+###    Mechanical  
+###    Electrical  
+###    Simulations 
+###    Testing 
