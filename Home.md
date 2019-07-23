@@ -9,3 +9,9 @@ There are 3 main goals:
 3. Release a payload containing entry survuvability ballistic objects to deorbit to compare the mass disintegration rates and eventually develop a aircraft warning system to avoid collision with surviving pieces of spacecraft and meteorites. 
 
 ## About Us 
+
+Maximilian Schommer - Mechetronics Systems Engineer
+Dhara Patel - Electrical Engineer
+Emma Chickles - Electrical Engineer
+Abigail Nordwall - Mechanical Engineer
+Justin Kuminane - Physics Engineer 
