@@ -14,4 +14,4 @@ There are 3 main goals:
 [Dhara Patel](https://www.linkedin.com/in/dhara-p/) - _Electrical Engineer_  
 [Emma Chickles](https://www.linkedin.com/in/emma-chickles/) - _Electrical Engineer_  
 Abigail Nordwall - _Mechanical Engineer_  
-[Justin Kunimune](https://www.linkedin.com/in/justinkunimune/) - _Physics Engineer_   
+[Justin Kunimune](https://kunimune.home.blog/) - _Physics Engineer_   
