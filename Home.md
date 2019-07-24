@@ -6,7 +6,7 @@ The NASA Johnson Space Center employed Olin College to develop 3 Twiggs' ThinSat
 There are 3 main goals: 
 1. Establish absolute calibration of the sole radar by passing 4 dipole targets across the rad that is used to characterize and count 97.5% of the hazardous debris in low earth orbit. 
 2. Collect UV, IR, etc. data on pyrolysis of acetone in order to explore and characterize a new phenomenon of re-entry that could be affecting the thermal calculations of re-entering spacecraft. 
-3. Release a payload containing entry survuvability ballistic objects to deorbit to compare the mass disintegration rates and eventually develop a aircraft warning system to avoid collision with surviving pieces of spacecraft and meteorites. 
+3. Release a payload containing entry survivability ballistic objects to deorbit to compare the mass disintegration rates and eventually develop a aircraft warning system to avoid collision with surviving pieces of spacecraft and meteorites. 
 
 ## About Us 
 
