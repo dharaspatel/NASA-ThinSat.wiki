@@ -10,7 +10,7 @@ There are 3 main goals:
 
 ## About Us 
 
-[Maximilian Schommer](https://www.linkedin.com/in/maximilian-schommer-305302102/) - _Mechatronics Systems Engineer_  
+[Maximilian Schommer](https://www.maxschommer.com) - _Mechatronics Systems Engineer_  
 [Dhara Patel](https://www.linkedin.com/in/dhara-p/) - _Electrical Engineer_  
 [Emma Chickles](https://www.linkedin.com/in/emma-chickles/) - _Electrical Engineer_  
 Abigail Nordwall - _Mechanical Engineer_  
