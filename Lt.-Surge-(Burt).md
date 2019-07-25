@@ -2,7 +2,7 @@ There are two missions to occur on Lt. Surge, pyrolysis and radar calibration. T
 
 ## Launchers
 
-***
+*
 
 ### Previous Design
 
@@ -24,4 +24,4 @@ The Previous rifled system was too large to fit in a thin sat and didn't use the
 
 
 ## Pyrolysis
-***
+*
