@@ -15,4 +15,6 @@ The now known position is used to determine the state of the satellite. The stat
 
 ## Melt Wires
 The release mechanism of these experiments are controlled by nichrome melt wires. When activated by the ATMEGA, the melt wires will burn through 0.014'' Kevlar thread (with a melt temperature of 600F) that compresses the springs in the rifled barrel launchers for the radar calibration experiment and contain the acetone in a double sealed container for the pyrolysis experiment. Testing showed that the optimal gauge and length of the melt wire to give consistent and reliable burning of the Kevlar thread is 34g and 8cm.
+
+##Important Design Decisions
  
