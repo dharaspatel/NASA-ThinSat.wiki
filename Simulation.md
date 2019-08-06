@@ -1,6 +1,6 @@
 Because the NEXRAD callibration mission required that the spacecraft point in a particular direction with respect to the Earth and orbit path, an attitude control system needed to be conceived and validated. Without access to means of zero-G experiments, the team turned to computer simulations. Extensive physical simulations were performed to determine that a single permanent magnet with a magnetic dipole of least 0.05&thinsp;A&middot;m<sup>2</sup> was enough to orient the launcher axis along the magnetic field, ensuring that launched dipoles would not be eclipsed by the spacecraft from the ground or collide with other thinsats in the constellation.
 
-The simulation code is actually stored in a different repository: [[https://github.com/maxschommer/Satellites]].
+The simulation code is actually stored in a different repository, [[https://github.com/maxschommer/Satellites]], and simulation results can be found in [[https://drive.google.com/open?id=1bCfkGDkTuRL8T7jtv6Qhaf2igBgCPZ_S]].
 
 # Assumptions
 
