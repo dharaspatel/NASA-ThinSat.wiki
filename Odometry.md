@@ -29,4 +29,6 @@ where `j` is the index of the upcoming orbit. Each sunset, `j` increments and a 
 
 ## Results
 
-With all of that potential variation and uncertainty, the satellite was not able to guess its position much more accurately via the first-order method than with the zeroth-order one on the first simulated orbit. After that, though, the accuracy gradually increased until the ninth orbit, where a simulated satellite offset from its expected position by 100&thinsp;km could guess its actual position to within -5 (note, not the actual number).
+With all of that potential variation and uncertainty, the satellite guessed its position less accurately via the spline method than with the zeroth-order method on the first simulated orbit. After that, though, the accuracy gradually increased until the ninth orbit, where a simulated satellite offset from its expected position by 200&thinsp;km could guess its actual position to within 30.
+
+While more simulations and more precise sunwend detection could help to improve that accuracy, the primary limiting factor at this point is the linear method itself. A more advanced method using a neural network or analytic orbital mechanics could achieve much higher accuracy. However, this spline method is sufficiently accurate for our needs.
