@@ -24,3 +24,6 @@ The Previous rifled system was too large to fit in a thin sat and didn't use the
 
 ## Pyrolysis
 
+### Odometry
+
+The pyrolysis experiment is supposed to take place on the antepenultimate and penultimate nights, to ensure that it takes place at the lowest altitude possible without risking the satellite deorbiting before it is done. As it turns out, this is easily done simply by taking note of the length of the previous orbit. The satellite records the sunset-to-sunset length of each orbit and compares that length to the one before it. If the change in orbit length between the last orbit and the orbit before last is less than or equal to 363.5&thinsp;s minus 0.0704 times the length of the last orbit, then that orbit must have been the antepenultimate one. It thus concludes that it is in the end days and commences the pyrolysis experiment at the next available opportunity, and then again at the opportunity after that.
