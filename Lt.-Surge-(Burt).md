@@ -9,7 +9,7 @@ Two options were previously explored by the Fall 2018 Class, a rifled tube launc
 
 
 #### Rifled Tubes
-The Previous rifled system was too large to fit in a thin sat and didn't use the available space well. In addition, the intial velecity upon launching was above the acceptable maximum.
+The Previous rifled system was too large to fit in a thin sat and didn't use the available space well. In addition, the initial velocity upon launching was above the acceptable maximum.
 
 #### Geared System
 
