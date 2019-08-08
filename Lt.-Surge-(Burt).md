@@ -7,7 +7,6 @@ There are two missions to occur on Lt. Surge, pyrolysis and radar calibration. T
 
 Two options were previously explored by the Fall 2018 Class, a rifled tube launcher and a geared system. Each system had issues which made them not able to be used in our final system.
 
-
 #### Rifled Tubes
 The Previous rifled system was too large to fit in a thin sat and didn't use the available space well. In addition, the initial velocity upon launching was above the acceptable maximum.
 
@@ -23,6 +22,10 @@ The Previous rifled system was too large to fit in a thin sat and didn't use the
 
 
 ## Pyrolysis
+
+### Mechanical
+
+To store the acetone for several months and then release it within a few seconds, we designed a box with a lid and two seals made out of viton O-rings. The lid is held down by kevlar strings, four permanent ones on one side and two separately-actuated meltwire ones on the other. When the meltwires trigger, a linear spring inside the chamber pushes the lid off to the side with the intact strings, and the acetone is exposed to the cold lifeless vacuum of space.
 
 ### Odometry
 
