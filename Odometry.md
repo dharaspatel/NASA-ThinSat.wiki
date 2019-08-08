@@ -45,4 +45,4 @@ The satellite records the sunset-to-sunset length of each orbit and compares tha
 
 There is about an 8% chance that that triggers one orbit too soon, but this is in line with the spirit of the mission of the requirement, which is to get the experiment in as low an altitude as possible. See [explore_deorbit.py](https://github.com/dharaspatel/NASA-ThinSat/blob/master/Programming/location_timing/explore_deorbit.py) for graphs and origins of that calculation.
 
-The only limitation to this method is that it detects the antepenultimate _orbit_ and not the antepenultimate _moonless eclipse_. However, since we still don't know our potential launch dates, we have been unable to definitively determine whether we risk the final eclipses being completely moonful.
+A separate precomputed table of times when the spacecraft can see the moon determines if there is a moonless portion of each of the last eclipses and when it begins or ends.
