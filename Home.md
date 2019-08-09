@@ -13,5 +13,5 @@ There are 3 main goals:
 [Maximilian Schommer](https://www.maxschommer.com) - _Mechatronics Systems Engineer_  
 [Dhara Patel](https://www.linkedin.com/in/dhara-p/) - _Electrical Engineer_  
 [Emma Chickles](https://www.linkedin.com/in/emma-chickles/) - _Electrical Engineer_  
-[Abigail Nordwall](https://www.google.com/search?q=abigail+nordwall&rlz=1C1GCEU_enUS850US850&oq=abigail+nordwall&aqs=chrome..69i57.5349j0j1&sourceid=chrome&ie=UTF-8) - _Mechanical Engineer_  
+[Abigail Nordwall](https://lmgtfy.com/?q=abigail+nordwall) - _Mechanical Engineer_  
 [Justin Kunimune](https://kunimune.home.blog/) - _Physics Engineer_   
