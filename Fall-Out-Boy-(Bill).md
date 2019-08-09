@@ -5,3 +5,4 @@ Bill (Fall Out Boy) is to release a payload containing entry survivability balli
 - [ ] Release several carbon rods over the Space Fence.
 
 ## Design Decisions 
+The carbon rods only need to be released over the Space Fence, but not propelled in any way. Two kevlar strings hold in each rod. Meltwire will be used to melt through the kevlar holding the rods down, and allow them to drift away from the satellite.
