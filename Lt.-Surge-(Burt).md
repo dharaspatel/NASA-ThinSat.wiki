@@ -11,7 +11,7 @@ There are two missions to occur on Lt. Surge, pyrolysis and radar calibration. T
 ## Launchers
 
 
-        ### Previous Design (Fall 18)
+### Previous Design (Fall 18)
 
 Two options were previously explored by the Fall 2018 Class, a rifled tube launcher and a geared system. Each system had issues which made them not able to be used in our final system.
 
@@ -27,6 +27,9 @@ The Previous rifled system was too large to fit in a thin sat and didn't use the
 
 ##### Fall 18 Redesign and Reconfiguration
 ![](https://scontent-ort2-1.xx.fbcdn.net/v/t1.15752-9/68636316_765544890530314_6933338527379750912_n.jpg?_nc_cat=109&_nc_eui2=AeHPzieB9HgxH09GQzi8ypRk3mX8RQmUWwJ9OFwsPToNYDtdsYtruM-JJ1ukLc1sFu7t0q8U0roV-JSTG_khjvx6AGmG1_KsvTWurCUHmsDobA&_nc_oc=AQlzTQe1_0bIqkjcRD1vhBeQYzWS4Gctux17zAXC58YsGaRoQRZK6nQY-qp-WAFoyP0&_nc_ht=scontent-ort2-1.xx&oh=862923a0b34c3a9ee79acf0c925be339&oe=5DE9012C) ![](https://scontent-ort2-1.xx.fbcdn.net/v/t1.15752-9/68780889_752112051884529_4652329916719693824_n.jpg?_nc_cat=103&_nc_eui2=AeFM-xQmkwQ65zHQOBBl2xIkQR5-VGO-NtY33q4X5d8kLMgVYZialqnekje4ZE--zLfOPwP-chPIpA-_GOULmsaLKd9Ku7qKUyxi8wz8M8eDrw&_nc_oc=AQki5aEnd9fNA3GCwqOU9Cbz-txPIY7FqXoyr__BSPA_aX9Ap9M6NhVw2ilSDrCFX8c&_nc_ht=scontent-ort2-1.xx&oh=8af93ca2645af3ae008149f883b327f2&oe=5DCCB2CE)
+
+##### New Rifled Design
+
 
 #### Geared System
 
